@@ -8,7 +8,7 @@ Coffee coffee grade(1,2,3)    Determine grade rate;    Grade rate
                               3=UGX 5,500
 Weight(1 to 10,000kg)         Weight * Grade rate       Grade cost
 
-Moisture(0 to 30%)            0 to 12% =No deduction
+Moisture(0 to 30%)            0 to 12% =No deduction     Moisture deduction
                               13 to 15% =UGX 300 per kg
                               16 to 20%=UGX 800 per kg
                               21 to 30%=UGX 1,500 per kg 
