@@ -9,11 +9,11 @@
 #define DEDUCT_21_30    1500
 
 int main(void) {
-    char next ,next2 ;
+    char next ,next2, next3;
 
     int coffee_grade, weight, moisture;
-    int deduction, rate, cost;
-    int total_deduction, grade_cost;
+    int deduction, rate;
+    long cost, total_deduction, grade_cost;
 
     printf("--------------------------------------------\n");
     printf("COFFEE BUYING PROGRAM\n");
@@ -23,29 +23,29 @@ int main(void) {
 
     printf("Enter coffee grade (1-3): ");
     if (scanf("%d%c", &coffee_grade , &next) == 2  && next == '\n' && coffee_grade >= 1 && coffee_grade <= 3) {
-        
+
     }
     else {
         printf("Rejected: Coffee grade must be 1, 2 or 3. No slip is printed. \n");
         return 0 ;
     }
 
-    
+
     printf("Enter coffee weight (1-10000 kg): ");
     if (scanf("%d%c", &weight , &next2) == 2 &&next2 == '\n' && weight >= 1 && weight <= 10000) {
-    
-    
+
+
     }
     else {
         printf("Rejected: Weight must be a whole number from 1 to 10000 kg. No slip  is printed.\n");
         return 0 ;
     }
-    
-    
+
+
     printf("Enter moisture percentage (0-30): ");
-    if (scanf("%d", &moisture) == 1 && moisture >= 0 && moisture <= 30) {
-     
-	
+    if (scanf("%d%c", &moisture, &next3) == 2 && next3 == '\n' && moisture >= 0 && moisture <= 30) {
+
+
 	 switch (coffee_grade) {
 
         case 1:
@@ -61,7 +61,7 @@ int main(void) {
             break;
     }
 
-    
+
     if (moisture <= 12) {
         deduction = 0;
     }
@@ -85,14 +85,17 @@ int main(void) {
     printf("Grade:                  %d\n", coffee_grade);
     printf("Weight (kg):            %d\n", weight);
     printf("Moisture (%%):           %d\n", moisture);
-    printf("Cost at Grade (UGX):    %d\n", grade_cost);
-    printf("Total deduction (UGX):  %d\n", total_deduction);
-    printf("Amount paid (UGX):      %d\n", cost);
+    printf("Cost at Grade (UGX):    %ld\n", grade_cost);
+    printf("Total deduction (UGX):  %ld\n", total_deduction);
+    printf("Amount paid (UGX):      %ld\n", cost);
     printf("---------------------------------------\n");
 
     printf("\nThank you for using the program.\n");
 
     return 0;
 }
-else {}
+else {
+    printf("Rejected: Moisture must be a whole number from 0 to 30 percent. No slip is printed.\n");
+    return 0;
+}
 }
