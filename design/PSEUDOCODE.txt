@@ -1,0 +1,60 @@
+START
+  OUTPUT "COFFEE BUYING PROGRAM"
+  OUTPUT "Client: Kampala coffe Buyers Ltd"
+  OUTPUT "Group 5"
+
+  INPUT coffee_grade
+
+  IF coffee_grade is a whole number AND coffee_grade >= 1 AND coffee_grade <= 3 THEN
+
+    INPUT weight
+
+    IF weight is a whole number AND weight >= 1 AND weight <= 10000 THEN
+
+      INPUT moisture
+
+      IF moisture is a whole number AND moisture >= 0 AND moisture <= 30 THEN
+
+        IF coffee_grade = 1 THEN
+          SET rate = 8000
+        ELSE IF coffee_grade = 2 THEN
+          SET rate = 7000
+        ELSE
+          SET rate = 5500
+        END IF
+
+        IF moisture <= 12 THEN
+          SET deduction = 0
+        ELSE IF moisture <= 15 THEN
+          SET deduction = 300
+        ELSE IF moisture <= 20 THEN
+          SET deduction = 800
+        ELSE
+          SET deduction = 1500
+        END IF
+
+        SET grade_cost = weight * rate
+        SET total_deduction = weight * deduction
+        SET cost = grade_cost - total_deduction
+
+        OUTPUT "Grade: ", coffee_grade
+        OUTPUT "Weight (kg): ", weight
+        OUTPUT "Moisture (%): ", moisture
+        OUTPUT "Cost at Grade (UGX): ", grade_cost
+        OUTPUT "Total deduction (UGX): ", total_deduction
+        OUTPUT "Amount paid (UGX): ", cost
+
+      ELSE
+        OUTPUT "Rejected: Moisture must be a whole number from 0 to 30 percent. No slip is printed."
+      END IF
+
+    ELSE
+      OUTPUT "Rejected: Weight must be a whole number from 1 to 10000 kg. No slip is printed."
+    END IF
+
+  ELSE
+    OUTPUT "Rejected: Coffee grade must be 1, 2 or 3. No slip is printed."
+  END IF
+
+  OUTPUT "Thank you for using the program."
+END
