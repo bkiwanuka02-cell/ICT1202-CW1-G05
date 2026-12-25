@@ -9,6 +9,7 @@
 #define DEDUCT_21_30    1500
 
 int main(void) {
+    char next ,next2 ;
 
     int coffee_grade, weight, moisture;
     int deduction, rate, cost;
@@ -21,30 +22,29 @@ int main(void) {
     printf("--------------------------------------------\n");
 
     printf("Enter coffee grade (1-3): ");
-    if (scanf("%d", &coffee_grade) == 1 && coffee_grade >= 1 && coffee_grade <= 3) {
-        printf("Grade accepted.\n");
+    if (scanf("%d%c", &coffee_grade , &next) == 2  && next == "\n" && coffee_grade >= 1 && coffee_grade <= 3) {
+        
     }
     else {
         printf("Rejected: Coffee grade must be 1, 2 or 3. No slip is printed. \n");
+        return 0 ;
     }
 
     
     printf("Enter coffee weight (1-10000 kg): ");
-    if (scanf("%d", &weight) == 1 && weight >= 1 && weight <= 10000) {
-        printf("Weight accepted.\n");
+    if (scanf("%d%c", &weight , &next2) == 2 &&next2 == "\n" && weight >= 1 && weight <= 10000) {
+    
+    
     }
     else {
         printf("Rejected: Weight must be a whole number from 1 to 10000 kg. No slip  is printed.\n");
+        return 0 ;
     }
     
     
     printf("Enter moisture percentage (0-30): ");
     if (scanf("%d", &moisture) == 1 && moisture >= 0 && moisture <= 30) {
-        printf("Moisture accepted.\n");
-    }
-    else {
-        printf("Rejected: Moisture must be a whole number from 0 to 30 percent. No slip is printed.\n");   
-    }
+     
 	
 	 switch (coffee_grade) {
 
@@ -93,4 +93,6 @@ int main(void) {
     printf("\nThank you for using the program.\n");
 
     return 0;
+}
+else {}
 }
