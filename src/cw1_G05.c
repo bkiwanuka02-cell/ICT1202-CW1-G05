@@ -22,7 +22,7 @@ int main(void) {
     printf("--------------------------------------------\n");
 
     printf("Enter coffee grade (1-3): ");
-    if (scanf("%d%c", &coffee_grade , &next) == 2  && next == "\n" && coffee_grade >= 1 && coffee_grade <= 3) {
+    if (scanf("%d%c", &coffee_grade , &next) == 2  && next == '\n' && coffee_grade >= 1 && coffee_grade <= 3) {
         
     }
     else {
@@ -32,7 +32,7 @@ int main(void) {
 
     
     printf("Enter coffee weight (1-10000 kg): ");
-    if (scanf("%d%c", &weight , &next2) == 2 &&next2 == "\n" && weight >= 1 && weight <= 10000) {
+    if (scanf("%d%c", &weight , &next2) == 2 &&next2 == '\n' && weight >= 1 && weight <= 10000) {
     
     
     }
