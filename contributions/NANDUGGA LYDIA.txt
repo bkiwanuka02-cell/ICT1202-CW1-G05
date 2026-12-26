@@ -1,0 +1,11 @@
+Name: NANDUGGA LYDIA
+Registration Number: VU-BBC-2607-4063-DAY
+Group: ICT1202-CW1-G05
+
+WHAT I PRODUCED
+  The pseudocode for the coffee buying program.
+  My personal test row 3 screenshot 
+
+MY MAIN COMMITS
+  60e0a14 Add pseudocode for coffee buying program
+  ddc4681 Test Row 3_Nandugga Lydia
