@@ -1,0 +1,11 @@
+Name: KATONGOLE COLLINS MUGENYI
+Registration Number: VU-BSF-2607-2393-DAY
+Group: ICT1202-CW1-G05
+
+WHAT I PRODUCED
+  The flowchart for the coffee buying program.
+  My personal test row 3 screenshot
+
+MY MAIN COMMITS
+  6d50dfc Add flowchart.pdf to design folder
+  749335c Add personal test row3 Katongole
