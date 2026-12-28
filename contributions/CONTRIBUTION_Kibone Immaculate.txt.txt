@@ -1,0 +1,11 @@
+Name: KIBONE IMMACULATE 
+Registration Number: VU-BSF-2607-0519-DAY
+Group: ICT1202-CW1-G05
+
+WHAT I PRODUCED
+  The IPO table, Grade 1-3constants and moisture deduction rules for the coffee buying program.
+  My personal test row 9 screenshot
+
+MY MAIN COMMITS
+  4231a49 Add  IPO table, Grade 1-3 constants and moisture deduction rules to Analysis folder
+  c4af61a Add personal test screenshot Row9_Kibone Immaculate.png
