@@ -1,0 +1,27 @@
+DESIGN DECISIONS
+ICT 1202 Coursework One, Case 25 Version A, Group 5
+Client: Kampala Coffee Buyers Ltd
+
+Decision 1: How to find the price from the grade
+We chose: switch.
+We also considered: if and else if. The grade is a fixed code, 1, 2 or 3. switch is made for fixed codes. It is easy to read.
+
+Decision 2: How to find the deduction from the moisture
+We chose: if, else if and else.
+We also considered: switch.
+Why: Moisture is a range of numbers. switch does not work well with ranges. We test from the smallest range up. This gives the right answer on the edges.
+
+Decision 3: How to keep the prices and deductions
+We chose: names made with #define.
+We also considered: writing the numbers inside the sums. A price change is made in one place only. The sums are easy to read. The question asks for named constants.
+
+Decision 4: How to show the slip
+We chose: simple printf lines.
+Why: Simple printf is easy for us to understand. The spaces line up the amounts. The slip is neat. All amounts are in UGX.
+
+Decision 3: How to find the deduction from the moisture
+We chose: if, else if and else.
+We also considered: switch.
+Why: Moisture is a range of numbers, like 13 to 15. A switch is made for single values, not ranges. 
+With if and else if, we ask one question at a time from the top. The program stops at the first yes. So we only write the top number of each group. 
+This gives the right answer on the edges, such as 12 and 13.
