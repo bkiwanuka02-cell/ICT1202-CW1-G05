@@ -1,0 +1,9 @@
+Name: Munyagwa Cedrick Wabwire
+Registration Number: VU-BSE-2607-4712-DAY
+Group: ICT1202-CW1-G05
+
+WHAT I PRODUCED;
+   My personal test row 2 screenshot
+
+MY MAIN COMMITS;
+   936c600 Add personal test screenshot row2_Munyagwa_Cedrick_Wabwire
