@@ -1,0 +1,12 @@
+Name:          Kiwanuka Benedicto 
+Reg. number:   VU-BCD-2607-5275-DAY 
+Role:          Group Leader 
+
+What I produced:
+- Group repository and starting folders. 
+- My personal test row 5 screenshot. 
+
+My main commits: 
+a1eed8d  Initial commit of the group repository.
+bf0ec75  setup folders and starter files.
+e1775b5  Adding personal test row png.
