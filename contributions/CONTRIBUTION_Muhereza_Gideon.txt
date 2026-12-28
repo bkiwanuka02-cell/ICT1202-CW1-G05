@@ -1,0 +1,8 @@
+Name: MUHEREZA GIDEON
+Reg. number: VU-BCD-2607-1549-DAY
+Role: Testing
+What I produced:
+ - Tested the system to check that it works as expected
+ - Helped verify the test cases and reported issues found during testing
+My main commits
+ Added my contribution statement file
