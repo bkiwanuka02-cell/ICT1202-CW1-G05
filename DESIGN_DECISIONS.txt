@@ -25,3 +25,8 @@ We also considered: switch.
 Why: Moisture is a range of numbers, like 13 to 15. A switch is made for single values, not ranges. 
 With if and else if, we ask one question at a time from the top. The program stops at the first yes. So we only write the top number of each group. 
 This gives the right answer on the edges, such as 12 and 13.
+
+Decision 5: How to validate inputs in the flowchart and program flow
+We chose: step-by-step fail-fast validation (checking grade, weight, and moisture one at a time with immediate rejection exits).
+We also considered: collecting all three inputs first and checking them together at the end.
+Why: Checking each input immediately matches the Case 25 rule ("No slip is printed" on invalid input), stops bad values from entering calculations, and keeps the flowchart branches clean and easy to trace.
