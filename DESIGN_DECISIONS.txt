@@ -30,3 +30,18 @@ Decision 5: How to validate inputs in the flowchart and program flow
 We chose: step-by-step fail-fast validation (checking grade, weight, and moisture one at a time with immediate rejection exits).
 We also considered: collecting all three inputs first and checking them together at the end.
 Why: Checking each input immediately matches the Case 25 rule ("No slip is printed" on invalid input), stops bad values from entering calculations, and keeps the flowchart branches clean and easy to trace.
+
+Decision 6: How to handle out-of-range moisture values (0 to 30 percent)
+We chose: an explicit rejection message ("Rejected: Moisture must be a whole number from 0 to 30 percent. No slip is printed.") and an immediate return 0 exit.
+We also considered: leaving the out-of-range branch empty or letting the program continue.
+Why: An explicit message gives the user clear feedback across all three inputs instead of closing silently or printing a wrong slip.
+
+Decision 7: How to ensure inputs are whole numbers only
+We chose: reading each integer with a trailing character check (scanf("%d%c", &value, &next) == 2 && next == '\n').
+We also considered: plain scanf("%d", &value).
+Why: Plain %d partially reads decimal numbers (like 13.5 as 13) or trailing symbols (like 13%). Checking that the next character is '\n' guarantees only clean whole numbers pass validation.
+
+Decision 8: Which data type to use for UGX currency totals
+We chose: long integers (%ld) for grade_cost, total_deduction, and cost.
+We also considered: standard int (%d) or floating-point double.
+Why: Large coffee weights (up to 10,000 kg) multiplied by UGX rates can exceed standard 16-bit/32-bit int limits, and integer math avoids decimal rounding inaccuracies.
