@@ -6,7 +6,7 @@ Assigned role: Individual testor (Row 2)
 
 WHAT I PRODUCED;
    My personal test row 2 screenshot
-
+   An update to the design decisions file, added decisions 6 to 8
 MY MAIN COMMITS;
    936c600 Add personal test screenshot row2_Munyagwa_Cedrick_Wabwire
-   1bed229ce909a0f6dc67ad3b90c5be03eb9e6318
+   1bed229 Updated design decisions file for the coffee program
