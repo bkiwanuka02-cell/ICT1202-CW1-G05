@@ -8,14 +8,18 @@ Summary of Contributions:
 - Designed and structured the program flowchart illustrating the control flow, input validation checks, grade pricing logic, moisture deduction tiers, and final payment calculation for Case 25 (Produce Buying - Version A).
 - Reviewed and debugged src/cw1_G05.c to ensure the code logic matched the flowchart and Case 25 specifications (adding the missing moisture range rejection message, return 1; error exits, and long UGX currency formatting).
 - Verified Test-Data Sheet Row 1 and uploaded tests/row1_Shanitah.png.
+- Organized and placed the team's technical design decisions file inside the design folder (design/DECISIONS.txt) to keep repository deliverables properly structured. 
 
 Files created or updated:
+- design/DECISIONS.txt (team technical design decisions)
 - design/flowchart.pdf (final combined color-coded flowchart)
 - src/cw1_G05.c (added moisture rejection handling and long UGX formatting)
 - tests/row1_Shanitah.png (Test Row 1 console verification screenshot)
 - contributions/CONTRIBUTION_Shanitah.txt (this contribution report)
 
 Commit Hashes:
+- d52040a Remove duplicate root DESIGN_DECISIONS.txt
+- 8b32657 Add DECISIONS.txt to design folder.
 -012573f Add Test Row 1 screenshot (row1_Shanitah.png)
 -ef242f8 Fix moisture validation rejection on line 97
 -8a35acb Update flowchart
