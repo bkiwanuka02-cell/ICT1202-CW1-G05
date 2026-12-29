@@ -18,8 +18,8 @@ Files created or updated:
 - contributions/CONTRIBUTION_Shanitah.txt (this contribution report)
 
 Commit Hashes:
-- d52040a Remove duplicate root DESIGN_DECISIONS.txt
-- 8b32657 Add DECISIONS.txt to design folder.
+-d52040a Remove duplicate root DESIGN_DECISIONS.txt
+-8b32657 Add DECISIONS.txt to design folder.
 -012573f Add Test Row 1 screenshot (row1_Shanitah.png)
 -ef242f8 Fix moisture validation rejection on line 97
 -8a35acb Update flowchart
