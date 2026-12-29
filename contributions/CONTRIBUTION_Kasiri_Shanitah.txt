@@ -11,10 +11,10 @@ Summary of Contributions:
 - Organized and placed the team's technical design decisions file inside the design folder (design/DECISIONS.txt) to keep repository deliverables properly structured. 
 
 Files created or updated:
-- design/DECISIONS.txt (team technical design decisions)
 - design/flowchart.pdf (final combined color-coded flowchart)
 - src/cw1_G05.c (added moisture rejection handling and long UGX formatting)
 - tests/row1_Shanitah.png (Test Row 1 console verification screenshot)
+- design/DECISIONS.txt (team technical design decisions)
 - contributions/CONTRIBUTION_Shanitah.txt (this contribution report)
 
 Commit Hashes:
