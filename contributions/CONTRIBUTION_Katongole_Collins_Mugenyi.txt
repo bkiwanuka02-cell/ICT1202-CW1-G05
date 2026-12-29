@@ -9,3 +9,4 @@ WHAT I PRODUCED
 MY MAIN COMMITS
   6d50dfc Add flowchart.pdf to design folder
   749335c Add personal test row3 Katongole
+- Added Decision 5 (step-by-step validation) to DESIGN_DECISIONS.txt - commit b4c6a01
