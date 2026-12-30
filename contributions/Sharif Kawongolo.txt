@@ -3,4 +3,4 @@ Reg Number :VU-BCS-2607-3343-DAY
 Group: ICT1202-CW1-G05 
 Contributions: Pseudocode for case 5 , Program code for case 5
 COMMITS:
-38ff8b1 :
+38ff8b1 : Input Weight and mass validation 
