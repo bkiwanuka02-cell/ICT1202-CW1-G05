@@ -13,7 +13,7 @@
 | Row | Grade | Weight (kg) | Moisture (%) | Expected Output (UGX) | Actual Output (UGX) | Status | Screenshot |
 |---|---:|---:|---:|---:|---:|---|---|
 | 0 | 1 | 100 | 12 | 800,000 | 800,000 | PASS | row0.png.png |
-| 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_kasiri_Shanitah.png |
+| 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_Kasiri_Shanitah.png |
 | 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_Lawrence_Muhangi.png |
 | 2 | 2 | 50 | 15 | 335,000 | 335,000 | PASS | row2_Munyagwa_Cedrick_Wabwire.png |
 | 2 | 2 | 50 | 15 | 335,000 | 335,000 | PASS | row2_komukama.png |
