@@ -1,0 +1,23 @@
+ CONTRIBUTION REPORT – AHMED OMAR
+
+ 1. Personal & Group Details
+
+- Full Name: Ahmed Mohamed Omar
+- Registration Number:VU-BIT-2607-4613-DAY
+- GitHub Username:azmedyare81-sudo
+- Group Name: Group 5 / ICT1202-CW1-G05
+-Assigned Role: Lead Tester & Individual Tester
+
+2. Summary of Contributions
+
+1. Tested the C program using the official test cases (Rows 0–9).
+2. Compared actual program outputs with expected results.
+3. Performed additional testing using invalid inputs and boundary values.
+4. Tested decimal and non-numeric inputs to check input validation.
+5. Captured screenshots as evidence of testing activities.
+
+
+3. GitHub Commit Hashes:
+
+426e307 Adding personal test row3.Ahmed.omar.png
+f89248a Add complete test report 
