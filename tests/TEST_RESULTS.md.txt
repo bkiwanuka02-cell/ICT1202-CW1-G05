@@ -13,20 +13,23 @@
 | Row | Grade | Weight (kg) | Moisture (%) | Expected Output (UGX) | Actual Output (UGX) | Status | Screenshot |
 |---|---:|---:|---:|---:|---:|---|---|
 | 0 | 1 | 100 | 12 | 800,000 | 800,000 | PASS | row0.png |
-| 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_kasiri_shanitah.png |
-| 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_Lawrence_Muhangi.png
+| 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_shanitah.png |
+| 1 | 1 | 100 | 13 | 770,000 | 770,000 | PASS | row1_Lawrence_Muhangi.png |
 | 2 | 2 | 50 | 15 | 335,000 | 335,000 | PASS | row2_Munyagwa_Cedrick_Wabwire.png |
-| 3 | 2 | 50 | 16 | 310,000 | 310,000 | PASS | row3_Ahmed_Omar.png |
-| 3 | 2 | 50  | 16 | 310,000 |310,000  |PASS | row3_Sharif_Kawongolo.png
-| 3 | 2 | 50  | 16 | 310,000 |310,000  |PASS | row3_Nandugga_Lydia.png
-| 3 | 2 | 50  | 16 | 310,000 |310,000  |PASS | row3_Katongole_Collins_Mugenyi.png
+| 2 | 2 | 50 | 15 | 335,000 | 335,000 | PASS | row2_komukama.png |
+| 3 | 2 | 50 | 16 | 310,000 | 310,000 | PASS | row3_Ahmed_Omar..png |
+| 3 | 2 | 50  | 16 | 310,000 |310,000  |PASS | Row 3 Sharif Kawongolo.png |
+| 3 | 2 | 50  | 16 | 310,000 |310,000  |PASS | row3_Nandugga_Lydia.png |
+| 3 | 2 | 50  | 16 | 310,000 |310,000  |PASS | row3_Katongole_Collins_Mugenyi.jpg |
 | 4 | 3 | 200 | 20 | 940,000 | 940,000 | PASS | row4.png |
 | 5 | 3 | 200 | 21 | 800,000 | 800,000 | PASS | row5_Kiwanuka_Benedicto.png |
-| 6 | 1 | 1 | |  0 | 8,000 | 8,000 |    | PASS |  row6.png
+| 6 | 1 | 1  |  0 | 8,000 | 8,000 |    | PASS |  row6.png |
 | 7 | 2 | 10,000 | 30 | 55,000,000 | 55,000,000 | PASS | row7_Ssemambo-Amon.png |
 | 8 | 4 | 100 | 10 | Rejected: coffee grade must be 1,2, or 3. No slip is printed  | Rejected: coffee grade must be 1,2, or 3. No slip is printed | PASS | row8.png |
-| 9 | 1 | 100 | 31 | Rejected: Moisture must be whole number from 0 to 30. No slip printed | Rejected: Moisture must be whole number from 0 to 30. No slip is printed | PASS | row9_Kibone Immaculate.png |
-                    row9_Muhereza_Gideon.png
+| 9 | 1 | 100 | 31 | Rejected: Moisture must be whole number from 0 to 30. No slip printed | Rejected: Moisture must be whole number from 0 to 30. No slip is printed | PASS | Row 9_Kibone Immaculate.png |
+| 9 | 1 | 100 | 31 | Rejected: Moisture must be whole number from 0 to 30. No slip printed | Rejected: Moisture must be whole number from 0 to 30. No slip is printed | PASS | row9_Muhereza_Gideon.png |
+
+                    
 
 
  2. Additional Edge Case Testing
