@@ -83,11 +83,23 @@ int main(void) {
 
     printf("\n------------- COFFEE SLIP -------------\n");
     printf("Grade:                  %d\n", coffee_grade);
+    printf("Base Rate (UGX/kg):    %d\n", rate);
     printf("Weight (kg):            %d\n", weight);
     printf("Moisture (%%):           %d\n", moisture);
+    printf("Deduction (UGX/kg):     %d\n", deduction);
+	printf("Net Rate (UGX/kg):      %d\n", rate - deduction);
     printf("Cost at Grade (UGX):    %ld\n", grade_cost);
     printf("Total deduction (UGX):  %ld\n", total_deduction);
     printf("Amount paid (UGX):      %ld\n", cost);
+    if (moisture >= 21) {
+		printf("Storage Advisory:	HIGH MOISTURE Dry immediately before bagging.\n");
+}
+		else if (moisture >= 13) {
+	printf("Storage Advisory:	MODERATE Keep in ventilated store.\n");
+}
+		else {
+	printf("Storage Advisory:	OPTIMAL Ready for direct bagging.\n");
+}
     printf("---------------------------------------\n");
 
     printf("\nThank you for using the program.\n");
