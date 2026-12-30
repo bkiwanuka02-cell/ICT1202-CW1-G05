@@ -1,0 +1,10 @@
+NAME:KOMUKAMA MARY RONET
+REG:VU-BIT-2607-0082-DAY
+ROLE:TESTER
+
+What i produced:
+ my personal test row screenshot
+ helped and reported issues with the code
+  
+my main commits :
+ 21598be  add test png
