@@ -5,3 +5,4 @@ Contributions: Pseudocode for case 5 , Program code for case 5
 COMMITS:
 38ff8b1 : Input Weight and mass validation 
 0811e2e : Made more updated for the input validation
+dbc649f : Added extensions
