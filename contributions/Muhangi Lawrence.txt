@@ -1,0 +1,11 @@
+Name: MUHANGI LAWRENCE
+Registration number: VU-BCS-2511-0991-DAY
+Group: ICT1202-CW1_D-G05
+
+What i produced
+   My personal test row 1 screenshot
+
+My Commits
+  9c67854 Add personal test screenshot row1_Lawrence_Muhangi.png
+  Documented the main repository file (README.md)
+  
